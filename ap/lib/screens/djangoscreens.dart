@@ -1,0 +1,11 @@
+export '../screens/django_lessons/d1.dart';
+export '../screens/django_lessons/d2.dart';
+export '../screens/django_lessons/d3.dart';
+export '../screens/django_lessons/d4.dart';
+export '../screens/django_lessons/d5.dart';
+export '../screens/django_lessons/d6.dart';
+export '../screens/django_lessons/d7.dart';
+export '../screens/django_lessons/d8.dart';
+export '../screens/django_lessons/d9.dart';
+export '../screens/django_lessons/d10.dart';
+export '../screens/django_lessons/d11.dart';

@@ -1,0 +1,11 @@
+export '../screens/quizzes/l1.dart';
+export '../screens/quizzes/l2.dart';
+export '../screens/quizzes/l3.dart';
+export '../screens/quizzes/l4.dart';
+export '../screens/quizzes/l5.dart';
+export '../screens/quizzes/l6.dart';
+export '../screens/quizzes/l7.dart';
+export '../screens/quizzes/l8.dart';
+export '../screens/quizzes/l9.dart';
+export '../screens/quizzes/l10.dart';
+export '../screens/quizzes/l11.dart';
